@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-surface font-sans text-ink antialiased; }
+  h1, h2, h3, h4 { @apply font-display; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-[1280px] px-5 md:px-10; }
+  .section { @apply py-16 md:py-24; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-md px-6 py-3 text-sm font-semibold transition-colors; }
+  .btn-accent { @apply btn bg-accent text-ink hover:bg-amber; }
+  .btn-primary { @apply btn bg-primary text-white hover:bg-primary-light; }
+  .btn-ghost { @apply btn bg-white/10 text-white backdrop-blur hover:bg-white/20; }
+  .card { @apply rounded-xl bg-white shadow-sm; }
+  .blueprint-grid {
+    background-image:
+      linear-gradient(to right, rgba(255,255,255,.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255,255,255,.06) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
