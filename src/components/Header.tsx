@@ -19,8 +19,10 @@ export default function Header() {
             <Factory className="h-5 w-5" aria-hidden />
           </span>
           <span className="leading-tight">
-            <span className="block font-display text-lg font-bold text-primary">{site.name}</span>
-            <span className="block text-xs text-muted">Hetauda Industrial District, Nepal</span>
+            <span className="block font-display text-lg font-bold text-primary">
+              {site.name} <span aria-label="SOi">SO<sub className="text-[0.65em]">i</sub></span>
+            </span>
+            <span className="block text-xs text-muted">Hetauda-8, Makwanpur, Nepal</span>
           </span>
         </Link>
 

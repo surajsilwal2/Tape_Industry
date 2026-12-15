@@ -43,6 +43,7 @@ export default function ContactPage() {
               <p className="mt-3 text-sm text-muted">Phone</p>
               <a href={tel(site.phone)} className="block font-display text-xl font-bold text-primary hover:underline">{site.phone}</a>
               <a href={tel(site.altPhone)} className="mt-1 block text-sm font-medium hover:underline">{site.altPhone}</a>
+              <a href={tel(site.mobile)} className="mt-1 block text-sm font-medium hover:underline">{site.mobile}</a>
             </div>
             <div className="card p-6 shadow-xl">
               <Mail className="h-6 w-6 text-accent" aria-hidden />
@@ -80,12 +81,12 @@ export default function ContactPage() {
                 {/* Replace with a Google Maps <iframe> or a map image when ready */}
                 <Media src="/images/map-placeholder.png" alt="Hetauda factory map placeholder" label="Map placeholder: Hetauda Industrial District" className="mt-4 h-44 w-full rounded-lg" />
               </div>
-              <div className="card p-6 shadow-sm">
+              {site.liaisonAddress.length > 0 && <div className="card p-6 shadow-sm">
                 <p className="flex items-center gap-2 font-semibold text-primary"><MapPin className="h-5 w-5 text-accent" aria-hidden /> Kathmandu liaison office</p>
                 <address className="mt-3 not-italic leading-relaxed text-muted">
                   {site.liaisonAddress.map((l) => (<span key={l} className="block">{l}</span>))}
                 </address>
-              </div>
+              </div>}
             </div>
           </div>
 

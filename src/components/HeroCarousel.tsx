@@ -42,7 +42,7 @@ export default function HeroCarousel({ slides }: { slides: Slide[] }) {
                 i === index ? "opacity-100" : "pointer-events-none opacity-0"
               }`}
             >
-              <div className="lg:col-span-7">
+              <div className={`lg:col-span-7 transition-all duration-700 ${i === index ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"}`}>
                 <p className="inline-block rounded-md bg-white/10 px-3 py-1 text-sm text-white/80">{s.badge}</p>
                 {i === 0 ? (
                   <h1 className="mt-5 text-4xl font-extrabold tracking-tight md:text-6xl">{s.title}</h1>
@@ -63,7 +63,7 @@ export default function HeroCarousel({ slides }: { slides: Slide[] }) {
                   ))}
                 </dl>
               </div>
-              <div className="lg:col-span-5">
+              <div className={`lg:col-span-5 transition-all delay-100 duration-700 ${i === index ? "translate-x-0 opacity-100" : "translate-x-4 opacity-0"}`}>
                 <Media src={s.image} alt={s.caption} label={`Photo: ${s.caption}`} className="aspect-[4/3] w-full rounded-xl shadow-2xl" priority={i === 0} />
               </div>
             </div>

@@ -4,28 +4,26 @@
 // read from here.
 // ─────────────────────────────────────────────────────────────
 export const site = {
-  name: "Hetauda Tapes & Adhesives",
-  legalName: "Hetauda Tapes & Adhesives Industries Pvt. Ltd.",
+  name: "Shiva Om Industries",
+  legalName: "Shiva Om Industries",
   tagline: "Pioneering Nepal’s adhesive backbone",
   description:
-    "BOPP packaging tapes, masking tapes, duct tapes and custom printed tapes, manufactured in Hetauda Industrial District, Makwanpur, Nepal.",
+    "Tape manufacturing and supply from Hetauda, Makwanpur, Nepal.",
   established: 2008,
-  phone: "+977-57-520000",
-  altPhone: "+977-57-520111",
-  mobile: "+977-9800000000",
-  email: "info@hetaudatapes.com.np",
-  salesEmail: "sales@hetaudatapes.com.np",
-  adminEmail: "admin@hetaudatapes.com.np",
-  hours: "Sunday – Friday, 08:00 – 18:00 NST",
-  closed: "Closed on Saturdays and public holidays",
+  phone: "9862905048",
+  altPhone: "9855071988",
+  mobile: "057-413231",
+  email: "shivaomindustries@gmail.com",
+  salesEmail: "shivaomindustries@gmail.com",
+  adminEmail: "shivaomindustries@gmail.com",
+  hours: "Sunday – Friday, 09:00 – 17:00",
+  closed: "Closed on Saturdays",
   address: [
-    "Plot 42-B, Sector 3",
-    "Hetauda Industrial District (HID)",
-    "Hetauda, Makwanpur",
-    "Bagmati Province, Nepal",
+    "Hetauda-8",
+    "Makwanpur, Nepal",
   ],
-  liaisonAddress: ["New Road / Teku Commercial Hub", "Kathmandu Metropolitan City", "Bagmati Province, Nepal"],
-  certifications: "ISO 9001:2015 & RoHS Certified",
+  liaisonAddress: [],
+  certifications: "",
 };
 
 export const tel = (n: string) => `tel:${n.replace(/[^+\d]/g, "")}`;

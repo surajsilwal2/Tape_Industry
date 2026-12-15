@@ -8,11 +8,13 @@ export default function Footer() {
       <div className="container-page py-14">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <p className="font-display text-lg font-bold text-white">{site.name}</p>
-            <p className="mt-3 text-sm leading-relaxed">{site.description}</p>
-            <p className="mt-4 flex items-center gap-2 text-sm text-white">
-              <BadgeCheck className="h-4 w-4 text-amber" aria-hidden /> {site.certifications}
+            <p className="font-display text-lg font-bold text-white">
+              {site.name} <span aria-label="SOi">SO<sub className="text-[0.65em]">i</sub></span>
             </p>
+            <p className="mt-3 text-sm leading-relaxed">{site.description}</p>
+            {site.certifications && <p className="mt-4 flex items-center gap-2 text-sm text-white">
+              <BadgeCheck className="h-4 w-4 text-amber" aria-hidden /> {site.certifications}
+            </p>}
           </div>
 
           <div>
